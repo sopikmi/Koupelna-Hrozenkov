@@ -35,11 +35,16 @@ a{color:var(--sage-d)}
 .fig canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .hint{position:absolute;left:12px;bottom:10px;font-size:13px;background:rgba(20,24,22,.62);color:#fff;padding:4px 10px;border-radius:12px;pointer-events:none}
 .load{position:absolute;inset:0;display:grid;place-items:center;color:#333;font-size:15px}
+.tilebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:12px 2px 0;font-size:14px;color:var(--mute)}
+#tiles{display:flex;flex-wrap:wrap;gap:6px}
+#tiles button{min-height:40px;display:inline-flex;align-items:center;gap:8px;padding:0 12px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Figtree,system-ui,sans-serif;cursor:pointer}
+#tiles button[aria-pressed=true]{border-color:var(--sage-d);box-shadow:inset 0 0 0 1px var(--sage-d)}
+#tiles i{width:16px;height:16px;border-radius:4px;border:1px solid rgba(0,0,0,.2)}
 .cap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:start;padding:14px 2px 0}
 .cap h2{font-size:22px}
 .cap p{margin:4px 0 0;color:var(--mute);max-width:75ch}
 .rst{min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Figtree,system-ui,sans-serif;cursor:pointer}
-body.clean .top,body.clean .views,body.clean .cap,body.clean .hint,body.clean .notes,body.clean .prod{display:none}
+body.clean .tilebar,body.clean .top,body.clean .views,body.clean .cap,body.clean .hint,body.clean .notes,body.clean .prod{display:none}
 body.clean .stage{max-width:none;padding:0}body.clean .fig{height:100vh;border-radius:0}
 </style>
 <header class="top">
@@ -49,6 +54,7 @@ body.clean .stage{max-width:none;padding:0}body.clean .fig{height:100vh;border-r
 <nav class="views" id="views" aria-label="Pohledy"></nav>
 <section class="stage">
 <div class="fig" id="fig"><div class="load" id="load">Načítám 3D model…</div><span class="hint">Táhni pro rozhlížení · kolečko/štípnutí = zoom</span></div>
+<div class="tilebar"><span>Barva obkladu sprchy:</span><div id="tiles"></div></div>
 <div class="cap"><div><h2 id="vt"></h2><p id="vd"></p></div><button class="rst" id="rst">Zpět na výchozí</button></div>
 </section>
 
@@ -63,7 +69,8 @@ td.n{text-align:right;white-space:nowrap}
 .small{font-size:13px;color:var(--mute);margin:8px 0 0}
 </style>
 <style>.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}.gal a{display:block;text-decoration:none;color:var(--ink)}.gal img{width:100%;height:170px;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block}.gal span{display:block;font-size:14px;margin-top:6px}</style>
-<section class="prod"><h2>Obrázky pro řemeslníka</h2><div class="gal"><a href="obrazky/0-pudorys-s-rozmery.png"><img src="obrazky/0-pudorys-s-rozmery.png" alt="Půdorys s rozměry" loading="lazy"><span>Půdorys s rozměry</span></a><a href="obrazky/1-od-vchodu.png"><img src="obrazky/1-od-vchodu.png" alt="Od vchodu" loading="lazy"><span>Od vchodu</span></a><a href="obrazky/2-od-zachodu.png"><img src="obrazky/2-od-zachodu.png" alt="Od záchodu" loading="lazy"><span>Od záchodu</span></a><a href="obrazky/3-od-sprchy.png"><img src="obrazky/3-od-sprchy.png" alt="Od sprchy" loading="lazy"><span>Od sprchy</span></a><a href="obrazky/4-celem-k-umyvadlu.png"><img src="obrazky/4-celem-k-umyvadlu.png" alt="Čelem k umyvadlu" loading="lazy"><span>Čelem k umyvadlu</span></a><a href="obrazky/5-rez-shora.png"><img src="obrazky/5-rez-shora.png" alt="Řez shora" loading="lazy"><span>Řez shora</span></a><a href="obrazky/6-stena-za-wc.png"><img src="obrazky/6-stena-za-wc.png" alt="Stěna za WC" loading="lazy"><span>Stěna za WC</span></a></div><p style="margin:14px 0 0;font-size:16px"><a href="instalacni-podklady.pdf"><b>Instalační podklady pro řemeslníka (PDF, 6 listů A4)</b></a> – půdorys se zaměřovacími kótami, pohledy na stěny s výškami vývodů, seznam bodů a obecné požadavky.</p></section>
+<section class="prod"><h2>Obrázky pro řemeslníka</h2><div class="gal"><a href="obrazky/0-pudorys-s-rozmery.png"><img src="obrazky/0-pudorys-s-rozmery.png" alt="Půdorys s rozměry" loading="lazy"><span>Půdorys s rozměry</span></a><a href="obrazky/1-od-vchodu.png"><img src="obrazky/1-od-vchodu.png" alt="Od vchodu" loading="lazy"><span>Od vchodu</span></a><a href="obrazky/2-od-zachodu.png"><img src="obrazky/2-od-zachodu.png" alt="Od záchodu" loading="lazy"><span>Od záchodu</span></a><a href="obrazky/3-od-sprchy.png"><img src="obrazky/3-od-sprchy.png" alt="Od sprchy" loading="lazy"><span>Od sprchy</span></a><a href="obrazky/4-celem-k-umyvadlu.png"><img src="obrazky/4-celem-k-umyvadlu.png" alt="Čelem k umyvadlu" loading="lazy"><span>Čelem k umyvadlu</span></a><a href="obrazky/5-rez-shora.png"><img src="obrazky/5-rez-shora.png" alt="Řez shora" loading="lazy"><span>Řez shora</span></a><a href="obrazky/6-prava-stena.png"><img src="obrazky/6-prava-stena.png" alt="Pravá stěna – ručníky a WC" loading="lazy"><span>Pravá stěna – ručníky a WC</span></a></div><p style="margin:14px 0 0;font-size:16px"><a href="instalacni-podklady.pdf"><b>Instalační podklady pro řemeslníka (PDF, 6 listů A4)</b></a> – půdorys se zaměřovacími kótami, pohledy na stěny s výškami vývodů a úchytů, seznam bodů a obecné požadavky.</p></section>
+<section class="prod"><h2>Varianty barvy obkladu sprchy</h2><p style="margin:0 0 12px;color:var(--mute)">Ostatní zůstává stejné (zelené skříňky, bílá, dub, černé baterie). Ve 3D náhledu nahoře se barva dá přepínat tlačítky pod obrázkem.</p><div class="gal"><a href="obrazky/obklad/varianta-A.png"><img src="obrazky/obklad/varianta-A.png" alt="A – Šalvějová" loading="lazy"><span>A – Šalvějová</span></a><a href="obrazky/obklad/varianta-B.png"><img src="obrazky/obklad/varianta-B.png" alt="B – Písková béžová" loading="lazy"><span>B – Písková béžová</span></a><a href="obrazky/obklad/varianta-C.png"><img src="obrazky/obklad/varianta-C.png" alt="C – Bílá lesklá" loading="lazy"><span>C – Bílá lesklá</span></a><a href="obrazky/obklad/varianta-D.png"><img src="obrazky/obklad/varianta-D.png" alt="D – Terakota" loading="lazy"><span>D – Terakota</span></a><a href="obrazky/obklad/varianta-E.png"><img src="obrazky/obklad/varianta-E.png" alt="E – Lahvově zelená" loading="lazy"><span>E – Lahvově zelená</span></a><a href="obrazky/obklad/varianta-F.png"><img src="obrazky/obklad/varianta-F.png" alt="F – Šedobéžová (greige)" loading="lazy"><span>F – Šedobéžová (greige)</span></a></div></section>
 <section class="prod"><h2>Půdorys s rozměry</h2><div style="max-width:620px"><svg style="width:100%;height:auto;display:block;border-radius:10px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 726 924" font-family="Figtree,Arial,sans-serif" role="img" aria-label="Půdorys koupelny s rozměry">
 <defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 2 L5 5 L0 8" fill="none" stroke="#b03a2e" stroke-width="1.5"/></marker></defs>
 <rect width="100%" height="100%" fill="#ffffff"/>
@@ -79,13 +86,14 @@ td.n{text-align:right;white-space:nowrap}
 <tr><td>Skříňky nad pračkou</td><td>3× <a href="https://www.hornbach.cz/p/koupelnova-zavesna-skrinka-intedoor-trenta-salvejove-zelena-matna-35-x-58-x-23-cm-tre-hz-35-1d-p-s-a9146/12169995/">Intedoor Trenta závěsná, šalvějově zelená mat</a> vedle sebe (105 cm), ve výšce 190–248 cm; levé/pravé otevírání ověřit</td><td>35 × 58 × 23 cm</td><td class="n">3× 4 140 Kč</td></tr>
 <tr><td>Police nad pračkou</td><td>3× masivní dubová police WestTree s rovnou hranou, vč. skrytého upevnění (Kaufland), ve výšce 105 / 135 / 165 cm</td><td>100 × 25 × 2,5 cm</td><td class="n">cca 2,1–2,6 tis. Kč/ks</td></tr>
 <tr><td>Police nad WC</td><td>2× masivní dubová police WestTree s rovnou hranou, skryté upevnění, ve výšce 150 a 180 cm nad předstěnou</td><td>78–80 × 15 × 2,5 cm</td><td class="n">cca 1,2–1,5 tis. Kč/ks</td></tr>
+<tr><td>Ručníky u sprchy</td><td>hansgrohe AddStoris držák ručníků 648 mm (41747670) ve výšce 120 cm + 2× háček AddStoris (41742670) ve výšce 170 cm, černá matná; pravá stěna mezi sprchou a WC</td><td>65 × 3 × 7 cm</td><td class="n">dle nabídky</td></tr>
 <tr><td>Koš na prádlo</td><td>Relaxdays bambusový koš s víkem 72 l, šedý (Kaufland), stojí v rohu vedle pračky</td><td>40 × 60 × 30 cm</td><td class="n">775 Kč</td></tr>
 <tr><td>Nízká skříňka u dveří</td><td><a href="https://www.hornbach.cz/p/koupelnova-skrinka-nizka-intedoor-trenta-salvejove-zelena-matna-35-x-83-4-x-35-cm-tre-sn-35-1z-k-b-a9146/12170054/">Intedoor Trenta nízká, šalvějově zelená</a>, černá úchytka</td><td>35 × 83,4 × 35 cm</td><td class="n">dle nabídky</td></tr>
 <tr><td>Zrcadlo</td><td><a href="https://www.hornbach.cz/p/kulate-led-zrcadlo-do-koupelny-s-osvetlenim-ambiente-ronde-o-60-cm-411-019/10602814/">Ambiente Ronde Ø 60 cm</a>, LED 4000 K, IP44</td><td>Ø 60 × 3,5 cm</td><td class="n">2 820 Kč</td></tr>
 <tr><td>Sprcha</td><td><a href="https://www.hornbach.cz/p/sprchovy-system-s-termostatickou-baterii-hansgrohe-vernis-shape-100-x-100-mm-cerna-26286670/10571272/">hansgrohe Vernis Shape Showerpipe 230, černá mat</a>, termostat</td><td>hlavice 23 × 17 cm, rameno 43 cm</td><td class="n">14 085 Kč</td></tr>
 <tr><td>WC</td><td>Geberit iCon Rimfree Compact (vyložení 49 cm) + Duofix + tlačítko Sigma20 černé</td><td>35,5 × 33,5 × 49 cm</td><td class="n">dle nabídky</td></tr>
 <tr><td>Topný žebřík</td><td>Žebříkový radiátor 450 × 1320 mm, černý mat, na zeď (např. Korado Koralux Linear / Thermal KD)</td><td>45 × 132 cm</td><td class="n">cca 2–4 tis. Kč</td></tr>
-<tr><td>Obklad sprchy</td><td><a href="https://www.hornbach.cz/p/obklad-metro-vzhled-rural-7-5x30-cm-svetle-zelena/12381896/">Metro Rural 7,5 × 30 cm, světle zelená, lesk</a>, vlnitá hrana</td><td>7,5 × 30 cm</td><td class="n">599 Kč/m²</td></tr>
+<tr><td>Obklad sprchy</td><td>Metro 7,5 × 30 cm, lesk, na výšku – <b>barva se vybírá</b> (varianty: šalvějová, písková béžová, bílá, terakota, lahvově zelená, šedobéžová); např. <a href="https://www.hornbach.cz/p/obklad-metro-vzhled-rural-7-5x30-cm-svetle-zelena/12381896/">Rural světle zelená</a></td><td>7,5 × 30 cm</td><td class="n">599 Kč/m²</td></tr>
 <tr><td>Dlažba</td><td><a href="https://www.hornbach.cz/p/dlazba-imitace-betonu-lapis-grey-60-x-60-cm/10696652/">Lapis Grey 60 × 60 cm, imitace betonu</a>, rektifikovaná, R10</td><td>60 × 60 cm</td><td class="n">299 Kč/m²</td></tr>
 <tr><td>Ostatní obklad</td><td>Bílý rektifikovaný obklad 30 × 60 cm, lesk, do výšky 120 cm</td><td>30 × 60 cm</td><td class="n">—</td></tr>
 </tbody>
@@ -106,6 +114,7 @@ td.n{text-align:right;white-space:nowrap}
 <li><b>Zadní stěna:</b> pračka a nad ní po celé šířce (105 cm, od levé stěny po sprchu) tři dubové police ve výšce 105, 135 a 165 cm a nad nimi tři zelené skříňky Trenta 35 × 58 × 23 cm až ke stropu (190–248 cm). V rohu vedle pračky stojí bambusový koš na prádlo 40 × 30 cm.</li>
 <li><b>Levá stěna (od zadu):</b> černý žebřík 45 × 132 cm, umyvadlo Dante s kulatým zrcadlem, nízká skříňka s dvojzásuvkou nad ní.</li>
 <li><b>Sprcha:</b> walk-in 82 × 90 cm (příčka 90 cm), lineární žlab u zadní stěny, Showerpipe na pravé stěně.</li>
+<li><b>Pravá stěna u sprchy:</b> černý držák ručníků 65 cm ve výšce 120 cm a dva háčky na župany ve výšce 170 cm, hned na dosah ze sprchy.</li>
 <li><b>Stěna nad WC:</b> dvě dubové police 78 × 15 cm ve výšce 150 a 180 cm na dekorace, deska předstěny ve 115 cm jako třetí odkládací plocha.</li>
 <li><b>WC:</b> závěsné na pravé stěně v rohu u přední stěny, mísou k umyvadlové stěně. Předstěna 15 × 78 cm, výška 115 cm s dubovou deskou, osa mísy 40 cm od přední stěny. Před mísou zůstává asi 96 cm volna. Zídka odpadá.</li>
 </ul>
@@ -132,7 +141,7 @@ const VIEWS = {
   wc:      {n:'Od záchodu', pos:[172,150,205], tgt:[30,110,110], fov:76, d:'Od WC na pravé stěně: proti tobě umyvadlo se zrcadlem a skříňky, vpravo sprcha a pračka, vlevo vchod.'},
   sprcha:  {n:'Od sprchy', pos:[186,160,98], tgt:[30,108,215], fov:76, d:'Z kraje sprchy ke dveřím: vpravo umyvadlo a nízká skříňka, vlevo WC na předstěně, uprostřed průchod.'},
   umyvadlo:{n:'Čelem k umyvadlu', pos:[182,155,135], tgt:[0,118,135], fov:70, d:'Levá stěna: žebřík, umyvadlo Sanox Dante, zrcadlo Ø 60 cm, nízká skříňka s dvojzásuvkou.'},
-  wcstena: {n:'Stěna za WC', pos:[70,150,205], tgt:[195,148,205], fov:62, d:'Stěna nad předstěnou WC: dvě dubové police 78 × 15 cm ve výšce 150 a 180 cm na dekorace, nad nimi ventilátor.'},
+  wcstena: {n:'Pravá stěna (ručníky, WC)', pos:[35,150,150], tgt:[195,140,150], fov:72, d:'Pravá stěna: vlevo kraj sprchy, vedle ní držák ručníků hansgrohe AddStoris 65 cm a dva háčky, vpravo WC na předstěně a dvě dubové police nad ním.'},
   shora:   {n:'Řez shora', pos:[97,470,345], tgt:[97,0,112], fov:46, clip:140, d:'Řez ve výšce 140 cm pro orientaci.'}
 };
 const fig = document.getElementById('fig');
@@ -162,7 +171,9 @@ const floorB = canvas(256,256,(g,w,h)=>{g.fillStyle='#fff';g.fillRect(0,0,w,h);g
 const whiteC = canvas(1024,512,(g,w,h)=>{g.fillStyle='#d9d8d2';g.fillRect(0,0,w,h);const r=rnd(7);for(let i=0;i<2;i++)for(let j=0;j<2;j++){const v=243+r()*6;const gr=g.createLinearGradient(0,j*256,0,j*256+256);gr.addColorStop(0,`rgb(${v},${v},${v-2})`);gr.addColorStop(1,`rgb(${v-5},${v-5},${v-7})`);g.fillStyle=gr;g.fillRect(i*512+2,j*256+2,508,252)}});
 const whiteB = canvas(256,128,(g,w,h)=>{g.fillStyle='#fff';g.fillRect(0,0,w,h);g.fillStyle='#000';for(let i=0;i<=2;i++){g.fillRect(i*128-1,0,2,h);g.fillRect(0,i*64-1,w,2)}});
 // sage metro 7.5x30 glossy, handmade wavy look, block 30x60 = 4 cols x 2 rows
-const sageC = canvas(256,1024,(g,w,h)=>{g.fillStyle='#e6e8e2';g.fillRect(0,0,w,h);const r=rnd(11);for(let i=0;i<4;i++)for(let j=0;j<2;j++){const k=(r()-.5)*22,x=i*64+2,y=j*512+2;const gr=g.createLinearGradient(x,0,x+60,0);gr.addColorStop(0,`rgb(${126+k},${150+k},${124+k})`);gr.addColorStop(.35,`rgb(${142+k},${165+k},${138+k})`);gr.addColorStop(1,`rgb(${116+k},${140+k},${114+k})`);g.fillStyle=gr;g.fillRect(x,y,60,508);for(let s=0;s<30;s++){g.fillStyle=`rgba(255,255,255,${r()*.05})`;g.fillRect(x,y+r()*508,60,4+r()*40)}}});
+let TC=window.__tile||[126,150,124], TG=window.__grout||'#e6e8e2';
+const TILE_DRAW=(g,w,h)=>{g.fillStyle=TG;g.fillRect(0,0,w,h);const r=rnd(11);for(let i=0;i<4;i++)for(let j=0;j<2;j++){const k=(r()-.5)*22,x=i*64+2,y=j*512+2;const gr=g.createLinearGradient(x,0,x+60,0);gr.addColorStop(0,`rgb(${TC[0]+k},${TC[1]+k},${TC[2]+k})`);gr.addColorStop(.35,`rgb(${TC[0]+16+k},${TC[1]+15+k},${TC[2]+14+k})`);gr.addColorStop(1,`rgb(${TC[0]-10+k},${TC[1]-10+k},${TC[2]-10+k})`);g.fillStyle=gr;g.fillRect(x,y,60,508);for(let s=0;s<30;s++){g.fillStyle=`rgba(255,255,255,${r()*.05})`;g.fillRect(x,y+r()*508,60,4+r()*40)}}};
+const sageC = canvas(256,1024,TILE_DRAW);
 const sageB = canvas(128,512,(g,w,h)=>{const r=rnd(13);g.fillStyle='#000';g.fillRect(0,0,w,h);for(let i=0;i<4;i++)for(let j=0;j<2;j++){const x=i*32+1.5,y=j*256+1.5;const gr=g.createLinearGradient(x,0,x+29,0);gr.addColorStop(0,'#6a6a6a');gr.addColorStop(.15,'#f0f0f0');gr.addColorStop(.85,'#f0f0f0');gr.addColorStop(1,'#6a6a6a');g.fillStyle=gr;g.fillRect(x,y,29,253);for(let s=0;s<14;s++){g.fillStyle=`rgba(${r()>.5?255:150},${r()>.5?255:150},${r()>.5?255:150},.12)`;g.fillRect(x,y+r()*250,29,6+r()*20)}}});
 // natural oak
 const oakC = canvas(512,512,(g,w,h)=>{g.fillStyle='#c8a273';g.fillRect(0,0,w,h);const r=rnd(5);for(let k=0;k<260;k++){const y=r()*h,c=r();g.strokeStyle=`rgba(${120+c*50},${82+c*30},${44+c*20},${.08+r()*.22})`;g.lineWidth=.5+r()*2.4;g.beginPath();g.moveTo(0,y);for(let x=0;x<=w;x+=8)g.lineTo(x,y+Math.sin(x/(30+k%40)+k)*2.5+Math.sin(x/7+k)*.4);g.stroke()}for(let k=0;k<40;k++){g.fillStyle=`rgba(90,60,30,${.05+r()*.08})`;g.fillRect(r()*w,r()*h,20+r()*60,1)}});
@@ -187,8 +198,10 @@ function R(x0,x1,y0,y1,z0,z1,mat,r=.8,cast=true){const w=x1-x0,h=y1-y0,d=z1-z0;r
  const g=new S.ExtrudeGeometry(sh,{depth:d-2*r,bevelEnabled:true,bevelSize:r,bevelThickness:r,bevelSegments:3,curveSegments:4});g.translate(0,0,-(d-2*r)/2);const m=new S.Mesh(g,mat);m.position.set((x0+x1)/2,(y0+y1)/2,(z0+z1)/2);m.castShadow=cast;m.receiveShadow=true;scene.add(m);return m}
 function C(r1,r2,h,x,y,z,mat,rx=0,rz=0,seg=24){const m=new S.Mesh(new S.CylinderGeometry(r1,r2,h,seg),mat);m.position.set(x,y,z);m.rotation.set(rx,0,rz);m.castShadow=true;m.receiveShadow=true;scene.add(m);return m}
 // tiled plane; face: 'z+','z-','x+','x-','y+','y-'
+const SAGE_MAPS=[];
 function P(kind,tw,th,w,h,cx,cy,cz,face,opt){const base={floor:['floor','floorB',.6,.25],white:['white','whiteB',.2,.15],sage:['sage','sageB',.07,.35],hall:['hall',null,.6,0]}[kind];
- const mat=M(Object.assign({map:rep(T[base[0]],w/tw,h/th),roughness:base[2]},base[1]?{bumpMap:rep(T[base[1]],w/tw,h/th),bumpScale:base[3]}:{},opt||{}));
+ const mp=rep(T[base[0]],w/tw,h/th);if(kind==='sage')SAGE_MAPS.push(mp);
+ const mat=M(Object.assign({map:mp,roughness:base[2]},base[1]?{bumpMap:rep(T[base[1]],w/tw,h/th),bumpScale:base[3]}:{},opt||{}));
  const m=new S.Mesh(new S.PlaneGeometry(w,h),mat);m.position.set(cx,cy,cz);
  const rot={'z+':[0,0],'z-':[0,Math.PI],'x+':[0,Math.PI/2],'x-':[0,-Math.PI/2],'y+':[-Math.PI/2,0],'y-':[Math.PI/2,0]}[face];m.rotation.set(rot[0],rot[1],0);m.receiveShadow=true;scene.add(m);return m}
 
@@ -321,6 +334,12 @@ R(80,88,118,126,0,1.2,M({color:'#fafafa',roughness:.35}),.5,false);
  C(4,3,14,188,189.5,175,M({color:'#c9b99a',roughness:.4}));                         // vase
  R(183,193,182.5,186,205,222,M({color:'#b9a98c',roughness:.9}),.6); R(183.5,192.5,186,188.5,206,221,M({color:'#566a52',roughness:.8}),.6);}  // books
 
+// towel rail hansgrohe AddStoris 648 mm + 2 single hooks, matt black, on the right wall next to the shower
+{R(186,195,118,121.2,97.6,162.4,black,.6);                    // rail 648 x 32 x 70
+ R(192.5,195,117,122.5,97.6,100.6,black,.4); R(192.5,195,117,122.5,159.4,162.4,black,.4);
+ for(const z of [112,148]){R(192,195,168,170.1,z-1.5,z+1.5,black,.4)}   // hooks 30 mm
+ R(183,191,92,121,108,138,towelM('#cfc3b0'),2); R(190,193,152,168,108,116,towelM('#e9e3d8'),1.5);}
+
 // bathroom fan on right (exterior) wall at the shower edge, under the ceiling
 {const f=new S.Mesh(new S.CylinderGeometry(9,9,1.6,32),M({color:'#f4f4f2',roughness:.4}));f.rotation.z=Math.PI/2;f.position.set(194,225,100);scene.add(f);
  for(let i=0;i<4;i++)B(193.2,193.4,218+i*4,219+i*4,93,107,M({color:'#cfcfcc'}),false);}
@@ -364,6 +383,13 @@ const up=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=0;fig.style.cursor='gra
 fig.addEventListener('pointerup',up);fig.addEventListener('pointercancel',up);
 fig.addEventListener('wheel',e=>{e.preventDefault();fov=Math.max(35,Math.min(95,fov+e.deltaY*.03));draw()},{passive:false});
 
+const TILES=[['Šalvějová',[126,150,124],'#e6e8e2'],['Písková béžová',[196,178,150],'#efebe4'],['Bílá lesklá',[234,234,230],'#cfd0cc'],['Terakota',[178,104,76],'#e9e1d8'],['Lahvově zelená',[50,80,64],'#d9dcd6'],['Šedobéžová',[168,160,148],'#e4e1dc']];
+function setTile(i){TC=TILES[i][1];TG=TILES[i][2];TILE_DRAW(sageC.getContext('2d'),sageC.width,sageC.height);T.sage.needsUpdate=true;SAGE_MAPS.forEach(m=>m.needsUpdate=true);
+ document.querySelectorAll('#tiles button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));draw()}
+const tl=document.getElementById('tiles');
+if(tl){tl.innerHTML=TILES.map((t,i)=>`<button aria-pressed="${i===0}"><i style="background:rgb(${t[1].join(',')})"></i>${t[0]}</button>`).join('');
+ tl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setTile([...tl.children].indexOf(b))})}
+window.setTile=setTile;
 window.setView=setView;
 setView(location.hash.slice(1) in VIEWS ? location.hash.slice(1) : 'vchod');
 }
