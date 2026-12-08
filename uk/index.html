@@ -54,7 +54,7 @@ body.clean .stage{max-width:none;padding:0}body.clean .fig{height:100vh;border-r
 <nav class="views" id="views" aria-label="Pohledy"></nav>
 <section class="stage">
 <div class="fig" id="fig"><div class="load" id="load">Завантажую 3D-модель…</div><span class="hint">Тягніть для огляду · коліщатко/щипок = масштаб</span></div>
-<div class="tilebar"><span>Колір плитки в душі:</span><div id="tiles"></div></div>
+<div class="tilebar"><span>Варіант облицювання:</span><div id="tiles"></div></div>
 <div class="cap"><div><h2 id="vt"></h2><p id="vd"></p></div><button class="rst" id="rst">Повернути вигляд</button></div>
 </section>
 
@@ -69,8 +69,7 @@ td.n{text-align:right;white-space:nowrap}
 .small{font-size:13px;color:var(--mute);margin:8px 0 0}
 </style>
 <style>.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}.gal a{display:block;text-decoration:none;color:var(--ink)}.gal img{width:100%;height:170px;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block}.gal span{display:block;font-size:14px;margin-top:6px}</style>
-<section class="prod"><h2>Зображення для майстра</h2><div class="gal"><a href="../obrazky/0-pudorys-s-rozmery.png"><img src="../obrazky/0-pudorys-s-rozmery.png" alt="План із розмірами" loading="lazy"><span>План із розмірами</span></a><a href="../obrazky/1-od-vchodu.png"><img src="../obrazky/1-od-vchodu.png" alt="Від входу" loading="lazy"><span>Від входу</span></a><a href="../obrazky/2-od-zachodu.png"><img src="../obrazky/2-od-zachodu.png" alt="Від унітаза" loading="lazy"><span>Від унітаза</span></a><a href="../obrazky/3-od-sprchy.png"><img src="../obrazky/3-od-sprchy.png" alt="Від душу" loading="lazy"><span>Від душу</span></a><a href="../obrazky/4-celem-k-umyvadlu.png"><img src="../obrazky/4-celem-k-umyvadlu.png" alt="Навпроти умивальника" loading="lazy"><span>Навпроти умивальника</span></a><a href="../obrazky/5-rez-shora.png"><img src="../obrazky/5-rez-shora.png" alt="Розріз зверху" loading="lazy"><span>Розріз зверху</span></a><a href="../obrazky/6-prava-stena.png"><img src="../obrazky/6-prava-stena.png" alt="Права стіна – рушники та WC" loading="lazy"><span>Права стіна – рушники та WC</span></a><a href="../obrazky/7-chodba.png"><img src="../obrazky/7-chodba.png" alt="Коридор до ванної" loading="lazy"><span>Коридор до ванної</span></a><a href="../obrazky/8-chodba-od-koupelny.png"><img src="../obrazky/8-chodba-od-koupelny.png" alt="Коридор від ванної" loading="lazy"><span>Коридор від ванної</span></a><a href="../obrazky/9-chodba-skrin.png"><img src="../obrazky/9-chodba-skrin.png" alt="Коридор – вбудована шафа" loading="lazy"><span>Коридор – вбудована шафа</span></a><a href="../obrazky/10-prulez-na-pudu.png"><img src="../obrazky/10-prulez-na-pudu.png" alt="Люк на горище" loading="lazy"><span>Люк на горище</span></a><a href="../obrazky/11-pokoj-1.png"><img src="../obrazky/11-pokoj-1.png" alt="Кімната 1 від дверей" loading="lazy"><span>Кімната 1 від дверей</span></a><a href="../obrazky/12-pokoj-1-okno.png"><img src="../obrazky/12-pokoj-1-okno.png" alt="Кімната 1 – вікно Ekosun 7" loading="lazy"><span>Кімната 1 – вікно Ekosun 7</span></a><a href="../obrazky/13-pokoj-2.png"><img src="../obrazky/13-pokoj-2.png" alt="Кімната 2" loading="lazy"><span>Кімната 2</span></a><a href="../obrazky/14-pokoj-2-okno.png"><img src="../obrazky/14-pokoj-2-okno.png" alt="Кімната 2 – вікно" loading="lazy"><span>Кімната 2 – вікно</span></a><a href="../obrazky/15-pokoj-2-kaminka.png"><img src="../obrazky/15-pokoj-2-kaminka.png" alt="Кімната 2 – пічка" loading="lazy"><span>Кімната 2 – пічка</span></a><a href="../obrazky/16-pokoj-2-od-okna.png"><img src="../obrazky/16-pokoj-2-od-okna.png" alt="Кімната 2 від вікна" loading="lazy"><span>Кімната 2 від вікна</span></a><a href="../obrazky/17-pokoj-2-stena-k-pokoji-1.png"><img src="../obrazky/17-pokoj-2-stena-k-pokoji-1.png" alt="Кімната 2 – стіна до кімнати 1" loading="lazy"><span>Кімната 2 – стіна до кімнати 1</span></a><a href="../obrazky/18-pokoj-2-zadni-stena.png"><img src="../obrazky/18-pokoj-2-zadni-stena.png" alt="Кімната 2 – задня стіна" loading="lazy"><span>Кімната 2 – задня стіна</span></a></div><p style="margin:14px 0 0;font-size:16px"><a href="../instalacni-podklady-uk.pdf"><b>Монтажна документація для майстра (PDF, 7 аркушів A4)</b></a> – план із розмічувальними розмірами, розгортки стін із висотами виводів і кріплень, перелік точок, загальні вимоги та заміна вікон у кімнатах.</p></section>
-<section class="prod"><h2>Варіанти кольору плитки в душі</h2><p style="margin:0 0 12px;color:var(--mute)">Решта без змін (зелені шафки, біле, дуб, чорні змішувачі). У 3D-перегляді вгорі колір перемикається кнопками під зображенням.</p><div class="gal"><a href="../obrazky/obklad/varianta-A.png"><img src="../obrazky/obklad/varianta-A.png" alt="A – Шавлієво-зелена" loading="lazy"><span>A – Шавлієво-зелена</span></a><a href="../obrazky/obklad/varianta-B.png"><img src="../obrazky/obklad/varianta-B.png" alt="B – Пісочно-бежева" loading="lazy"><span>B – Пісочно-бежева</span></a><a href="../obrazky/obklad/varianta-C.png"><img src="../obrazky/obklad/varianta-C.png" alt="C – Біла глянцева" loading="lazy"><span>C – Біла глянцева</span></a><a href="../obrazky/obklad/varianta-D.png"><img src="../obrazky/obklad/varianta-D.png" alt="D – Теракотова" loading="lazy"><span>D – Теракотова</span></a><a href="../obrazky/obklad/varianta-E.png"><img src="../obrazky/obklad/varianta-E.png" alt="E – Пляшково-зелена" loading="lazy"><span>E – Пляшково-зелена</span></a><a href="../obrazky/obklad/varianta-F.png"><img src="../obrazky/obklad/varianta-F.png" alt="F – Сіро-бежева (greige)" loading="lazy"><span>F – Сіро-бежева (greige)</span></a></div></section>
+<section class="prod"><h2>Зображення для майстра</h2><div class="gal"><a href="../obrazky/00-pudorys-cely.png"><img src="../obrazky/00-pudorys-cely.png" alt="План – ванна, коридор і кімнати (вигляд зверху)" loading="lazy"><span>План – ванна, коридор і кімнати (вигляд зверху)</span></a><a href="../obrazky/01-pudorys-koupelny.png"><img src="../obrazky/01-pudorys-koupelny.png" alt="Ванна – план з розмірами" loading="lazy"><span>Ванна – план з розмірами</span></a><a href="../obrazky/B1-od-vchodu.png"><img src="../obrazky/B1-od-vchodu.png" alt="Варіант B – від входу" loading="lazy"><span>Варіант B – від входу</span></a><a href="../obrazky/B2-od-zachodu.png"><img src="../obrazky/B2-od-zachodu.png" alt="Варіант B – від унітаза" loading="lazy"><span>Варіант B – від унітаза</span></a><a href="../obrazky/B3-od-sprchy.png"><img src="../obrazky/B3-od-sprchy.png" alt="Варіант B – від душу" loading="lazy"><span>Варіант B – від душу</span></a><a href="../obrazky/B4-celem-k-umyvadlu.png"><img src="../obrazky/B4-celem-k-umyvadlu.png" alt="Варіант B – обличчям до умивальника" loading="lazy"><span>Варіант B – обличчям до умивальника</span></a><a href="../obrazky/B5-prava-stena.png"><img src="../obrazky/B5-prava-stena.png" alt="Варіант B – права стіна – рушники і WC" loading="lazy"><span>Варіант B – права стіна – рушники і WC</span></a><a href="../obrazky/B6-rez-shora.png"><img src="../obrazky/B6-rez-shora.png" alt="Варіант B – розріз зверху" loading="lazy"><span>Варіант B – розріз зверху</span></a><a href="../obrazky/D1-od-vchodu.png"><img src="../obrazky/D1-od-vchodu.png" alt="Варіант D – від входу" loading="lazy"><span>Варіант D – від входу</span></a><a href="../obrazky/D2-od-zachodu.png"><img src="../obrazky/D2-od-zachodu.png" alt="Варіант D – від унітаза" loading="lazy"><span>Варіант D – від унітаза</span></a><a href="../obrazky/D3-od-sprchy.png"><img src="../obrazky/D3-od-sprchy.png" alt="Варіант D – від душу" loading="lazy"><span>Варіант D – від душу</span></a><a href="../obrazky/D4-celem-k-umyvadlu.png"><img src="../obrazky/D4-celem-k-umyvadlu.png" alt="Варіант D – обличчям до умивальника" loading="lazy"><span>Варіант D – обличчям до умивальника</span></a><a href="../obrazky/D5-prava-stena.png"><img src="../obrazky/D5-prava-stena.png" alt="Варіант D – права стіна – рушники і WC" loading="lazy"><span>Варіант D – права стіна – рушники і WC</span></a><a href="../obrazky/D6-rez-shora.png"><img src="../obrazky/D6-rez-shora.png" alt="Варіант D – розріз зверху" loading="lazy"><span>Варіант D – розріз зверху</span></a><a href="../obrazky/H-chodba.png"><img src="../obrazky/H-chodba.png" alt="Коридор до ванної" loading="lazy"><span>Коридор до ванної</span></a><a href="../obrazky/H-chodba-od-koupelny.png"><img src="../obrazky/H-chodba-od-koupelny.png" alt="Коридор від ванної" loading="lazy"><span>Коридор від ванної</span></a><a href="../obrazky/H-chodba-skrin.png"><img src="../obrazky/H-chodba-skrin.png" alt="Коридор – вбудована шафа" loading="lazy"><span>Коридор – вбудована шафа</span></a><a href="../obrazky/H-prulez-na-pudu.png"><img src="../obrazky/H-prulez-na-pudu.png" alt="Люк на горище" loading="lazy"><span>Люк на горище</span></a><a href="../obrazky/H-pokoj-1.png"><img src="../obrazky/H-pokoj-1.png" alt="Кімната 1 від дверей" loading="lazy"><span>Кімната 1 від дверей</span></a><a href="../obrazky/H-pokoj-1-okno.png"><img src="../obrazky/H-pokoj-1-okno.png" alt="Кімната 1 – вікно Ekosun 7" loading="lazy"><span>Кімната 1 – вікно Ekosun 7</span></a><a href="../obrazky/H-pokoj-2.png"><img src="../obrazky/H-pokoj-2.png" alt="Кімната 2" loading="lazy"><span>Кімната 2</span></a><a href="../obrazky/H-pokoj-2-okno.png"><img src="../obrazky/H-pokoj-2-okno.png" alt="Кімната 2 – вікно" loading="lazy"><span>Кімната 2 – вікно</span></a><a href="../obrazky/H-pokoj-2-kaminka.png"><img src="../obrazky/H-pokoj-2-kaminka.png" alt="Кімната 2 – пічка" loading="lazy"><span>Кімната 2 – пічка</span></a><a href="../obrazky/H-pokoj-2-od-okna.png"><img src="../obrazky/H-pokoj-2-od-okna.png" alt="Кімната 2 від вікна" loading="lazy"><span>Кімната 2 від вікна</span></a><a href="../obrazky/H-pokoj-2-stena-k-pokoji-1.png"><img src="../obrazky/H-pokoj-2-stena-k-pokoji-1.png" alt="Кімната 2 – стіна до кімнати 1" loading="lazy"><span>Кімната 2 – стіна до кімнати 1</span></a><a href="../obrazky/H-pokoj-2-zadni-stena.png"><img src="../obrazky/H-pokoj-2-zadni-stena.png" alt="Кімната 2 – задня стіна" loading="lazy"><span>Кімната 2 – задня стіна</span></a></div><p style="margin:14px 0 0;font-size:16px"><a href="../pudorys.pdf"><b>План ванної, коридору і кімнат (PDF, A4)</b></a> – вигляд зверху з основними розмірами, дверима, вікнами, трубами опалення і пічкою.</p><p style="margin:8px 0 0;font-size:16px"><a href="../instalacni-podklady-uk.pdf"><b>Монтажна документація для майстра (PDF, 7 аркушів A4)</b></a> – план із розмічувальними розмірами, розгортки стін із висотами виводів і кріплень, перелік точок, загальні вимоги та заміна вікон у кімнатах.</p></section>
 <section class="prod"><h2>План із розмірами</h2><div style="max-width:620px"><svg style="width:100%;height:auto;display:block;border-radius:10px" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 726 924" font-family="Figtree,Arial,sans-serif" role="img" aria-label="Půdorys koupelny s rozměry">
 <defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 2 L5 5 L0 8" fill="none" stroke="#b03a2e" stroke-width="1.5"/></marker></defs>
 <rect width="100%" height="100%" fill="#ffffff"/>
@@ -93,16 +92,17 @@ td.n{text-align:right;white-space:nowrap}
 <tr><td>Душ</td><td><a href="https://www.hornbach.cz/p/sprchovy-system-s-termostatickou-baterii-hansgrohe-vernis-shape-100-x-100-mm-cerna-26286670/10571272/">hansgrohe Vernis Shape Showerpipe 230, чорний матовий</a>, термостат</td><td>лійка 23 × 17 см, кронштейн 43 см</td></tr>
 <tr><td>WC</td><td>Geberit iCon Rimfree Compact (виліт 49 см) + Duofix + кнопка Sigma20 чорна</td><td>35,5 × 33,5 × 49 cm</td></tr>
 <tr><td>Рушникосушка</td><td>Рушникосушка-драбинка 450 × 1320 мм, чорна матова, настінна (напр. Korado Koralux Linear / Thermal KD)</td><td>45 × 132 cm</td></tr>
-<tr><td>Плитка в душі</td><td>Метро 7,5 × 30 см, глянець, вертикально – <b>колір обирається</b> (варіанти: шавлієво-зелена, пісочно-бежева, біла, теракотова, пляшково-зелена, сіро-бежева); напр. <a href="https://www.hornbach.cz/p/obklad-metro-vzhled-rural-7-5x30-cm-svetle-zelena/12381896/">Rural світло-зелена</a></td><td>7,5 × 30 cm</td></tr>
+<tr><td>Облицювання стін</td><td>за обраним варіантом B або D – див. специфікацію матеріалів нижче</td><td>60 × 120 / 20 × 120 см</td></tr>
 <tr><td>Підлогова плитка</td><td><a href="https://www.hornbach.cz/p/dlazba-imitace-betonu-lapis-grey-60-x-60-cm/10696652/">Lapis Grey 60 × 60 см, під бетон</a>, ректифікована, R10</td><td>60 × 60 cm</td></tr>
 <tr><td>Підлога в кімнатах 1 і 2</td><td><a href="https://www.hornbach.cz/p/vinylova-підлога-parador-8-0-dub-svetly/10016433/">Parador 8.0 світлий дуб</a>, замок click, інтегрована звукоізоляція, клас навантаження 23/33; під підлогу на бетон PE-плівка; плінтуси білі <a href="https://www.hornbach.cz/c/podlahove-krytiny-obklady-a-dlazby/podlahove-krytiny/prislusenstvi-pro-podlahy/S11820">Skandor Platin FU60L</a> 19 × 58 × 2400 mm</td><td>дошка 128,5 × 19,4 см; бл. 27 м² + підрізка → 12 упаковок (≈ 30 м²); плінтуси бл. 28 м → 12 шт.</td></tr>
-<tr><td>Двері до кімнат 1 і 2</td><td><a href="https://www.hornbach.cz/p/bile-interierove-dvere-klasik-80p-cpl-plne/12179969/">KLASIK 80 CPL глухі білі</a> (П/Л за відкриванням), коробка-обкладка CPL біла за товщиною стіни, ручка з розеткою</td><td>80 × 197 см</td></tr>
+<tr><td>Двері до кімнат 1 і 2</td><td><a href="https://www.hornbach.cz/p/bile-interierove-dvere-klasik-80p-cpl-plne/12179969/">KLASIK 80 CPL глухі білі</a> (кімната 1 ліві, кімната 2 праві), коробка-обкладка CPL біла за товщиною стіни, ручка з розеткою</td><td>80 × 197 см</td></tr>
 <tr><td>Вікно в кімнати (3×, кімнати 1, 2 і третя)</td><td><a href="https://www.dekorland.cz/plastova-okna-trojkridla-bez-stredoveho-sloupku-ekosun-7-sirka-210-cm/plastove-okno-210x150-trojkridle-bez-stredoveho-sloupku-ekosun-7-swisspacer-ultimate/">Ekosun 7 тристулкове без центрального імпоста</a> (Dekorland), біле/горіх, потрійне скління Ug 0,5, Uw 0,78, фурнітура ROTO NT, 7 камер; постачання 9–16 днів</td><td>210 × 150 см (+3 см підставочний профіль)</td></tr>
-<tr><td>Інша плитка</td><td>Біла ректифікована плитка 30 × 60 см, глянець, до висоти 120 см</td><td>30 × 60 cm</td></tr>
 </tbody>
 </table>
 <p class="small">Перелік слугує підставою для майстра – конкретні вироби, розміри та розміщення. Варіанти й наявність перевірити перед замовленням.</p>
 </section>
+<section class="prod" id="materialy"><h2>Облицювання і плитка – варіанти B і D (специфікація матеріалів)</h2><p>Поки що розглядаються два варіанти. Обидва мають однакову сіру плитку Lapis Grey 60 × 60 у ванній і в коридорі та однакове обладнання; відрізняються облицюванням стін. Кількості розраховані за розмірами моделі (ванна 195 × 243 × 250 см, коридор 195 × 400 см) із запасом на підрізку 12–25 %; перед покупкою перевірити заміром. Перемикач варіантів – над 3D-моделлю.</p><h3>Варіант B – біле і тепле дерево</h3><p class="small">Білі глянцеві великі формати 60 × 120 на всіх стінах до стелі включно з душем, стінка WC в декорі темнішого дуба, сіра плитка на підлозі.</p><table><thead><tr><th>Позиція</th><th>Виріб</th><th>Де</th><th>Площа</th><th>Купити</th></tr></thead><tbody><tr><td>Облицювання стін і душу</td><td><a href="https://www.hornbach.cz/p/dlazba-super-white-60-x-120-cm-vysoce-leskla-bila/10571688/">Super White 60 × 120 см, біла глянцева, ректифікована, 2,16 м²/уп. (3 шт.)</a></td><td>усі стіни ванної до стелі включно з душем (крім стінки WC)</td><td class="n">23,6 м²</td><td class="n"><b>13 уп.</b> (28,1 м²)</td></tr><tr><td>Облицювання стінки WC</td><td><a href="https://www.hornbach.cz/p/dlazba-imitace-dreva-walkyria-oak-20-x-120-cm/10062494/">Walkyria oak 20 × 120 см, імітація дерева – дуб (тепліший, темніший), ректифікована, 1,68 м²/уп. (7 шт.)</a></td><td>передня і бокова сторона стінки WC (78 + 15 см × 112 см)</td><td class="n">1,0 м²</td><td class="n"><b>1 уп.</b> (1,7 м²)</td></tr><tr><td>Плитка на підлогу</td><td><a href="https://www.hornbach.cz/p/dlazba-imitace-betonu-lapis-grey-60-x-60-cm/10696652/">Lapis Grey 60 × 60 см, імітація бетону, ректифікована, R10, 1,8 м²/уп.</a></td><td>підлога ванної включно з душем + коридор + плінтус у коридорі</td><td class="n">13,0 м²</td><td class="n"><b>9 уп.</b> (16,2 м²)</td></tr><tr><td>Гідроізоляція</td><td>однокомпонентна гідроізоляційна мастика (напр. Ceresit CL 51 або Mapei Mapegum WPS), 2 шари</td><td>підлога ванної, стіни душу до стелі, інші стіни – завод 20 см</td><td></td><td class="n">бл. 15 кг</td></tr><tr><td>Гідроізоляційні стрічки та фасонні елементи</td><td>стрічка в кути, внутрішні й зовнішні кути, манжети на виводи (душ, умивальник, WC, пральна машина), манжета до трапу</td><td>кути і проходи</td><td></td><td class="n">бл. 15 м стрічки, 6 внутрішніх + 2 зовнішні кути, 6 манжет</td></tr><tr><td>Ґрунтовка</td><td>глибокопроникна ґрунтовка під гідроізоляцію і клей</td><td>стіни і підлога</td><td></td><td class="n">5 л</td></tr><tr><td>Клей</td><td>еластичний клей C2TE S1 для великих форматів, двостороннє нанесення</td><td>облицювання і плитка</td><td></td><td class="n">8 × 25 кг</td></tr><tr><td>Система вирівнювання</td><td>затискачі + клини для великих форматів (60 × 120)</td><td>облицювання і плитка</td><td></td><td class="n">1 набір (бл. 200 затискачів)</td></tr><tr><td>Затирка</td><td>цементна CG2WA, шов 2 мм</td><td>біла на облицювання, сіра на підлогу, коричнева/дуб на стінку WC</td><td></td><td class="n">біла 5 кг, сіра 5 кг, дуб 2 кг</td></tr><tr><td>Санітарний силікон</td><td>в кольорі затирки, в кути і навколо сантехніки</td><td>кути, душ, WC, умивальник</td><td></td><td class="n">4 картриджі</td></tr><tr><td>Кутові профілі</td><td>L-профіль 2,5 м, матовий чорний або білий (за облицюванням)</td><td>кромки перегородки душу, кут димоходу, кромки стінки WC, відкоси дверей</td><td></td><td class="n">6 шт.</td></tr><tr><td>Фарба на стелю</td><td>фарба для ванних з протигрибковою добавкою, біла</td><td>стеля</td><td></td><td class="n">1 л</td></tr></tbody></table><h3>Варіант D – світлий бетон і дерево</h3><p class="small">Задня стіна душу і стінка WC в декорі світлого дуба, боки душу в тій самій сірій плитці, що й підлога, інші стіни – біле облицювання до 120 см, вище фарба.</p><table><thead><tr><th>Позиція</th><th>Виріб</th><th>Де</th><th>Площа</th><th>Купити</th></tr></thead><tbody><tr><td>Облицювання задньої стіни душу і стінки WC</td><td><a href="https://www.hornbach.cz/p/dlazba-imitace-dreva-skien-oak-19-8x119-8-cm/12547147/">Skien oak 19,8 × 119,8 см, імітація дерева – світлий дуб, R10, 1,68 м²/уп.</a></td><td>задня стіна душу (82 × 250) + стінка WC (78 + 15 × 112)</td><td class="n">3,1 м²</td><td class="n"><b>3 уп.</b> (5,0 м²)</td></tr><tr><td>Бокові стіни душу + підлога</td><td><a href="https://www.hornbach.cz/p/dlazba-imitace-betonu-lapis-grey-60-x-60-cm/10696652/">Lapis Grey 60 × 60 см, імітація бетону, ректифікована, R10, 1,8 м²/уп.</a></td><td>бокові стіни душу і торець перегородки до стелі + підлога ванної і коридору + плінтус</td><td class="n">17,7 м²</td><td class="n"><b>11 уп.</b> (19,8 м²)</td></tr><tr><td>Облицювання інших стін до 120 см</td><td><a href="https://www.hornbach.cz/p/dlazba-super-white-60-x-120-cm-vysoce-leskla-bila/10571688/">Super White 60 × 120 см, біла глянцева, ректифікована, 2,16 м²/уп. (3 шт.)</a></td><td>стіни поза душем до висоти 120 см (2 ряди 120 × 60 горизонтально)</td><td class="n">7,5 м²</td><td class="n"><b>4 уп.</b> (8,6 м²)</td></tr><tr><td>Гідроізоляція</td><td>однокомпонентна гідроізоляційна мастика (напр. Ceresit CL 51 або Mapei Mapegum WPS), 2 шари</td><td>підлога ванної, стіни душу до стелі, інші стіни – завод 20 см</td><td></td><td class="n">бл. 15 кг</td></tr><tr><td>Гідроізоляційні стрічки та фасонні елементи</td><td>стрічка в кути, внутрішні й зовнішні кути, манжети на виводи (душ, умивальник, WC, пральна машина), манжета до трапу</td><td>кути і проходи</td><td></td><td class="n">бл. 15 м стрічки, 6 внутрішніх + 2 зовнішні кути, 6 манжет</td></tr><tr><td>Ґрунтовка</td><td>глибокопроникна ґрунтовка під гідроізоляцію і клей</td><td>стіни і підлога</td><td></td><td class="n">5 л</td></tr><tr><td>Клей</td><td>еластичний клей C2TE S1 для великих форматів, двостороннє нанесення</td><td>облицювання і плитка</td><td></td><td class="n">6 × 25 кг</td></tr><tr><td>Система вирівнювання</td><td>затискачі + клини для великих форматів (60 × 120)</td><td>облицювання і плитка</td><td></td><td class="n">1 набір (бл. 200 затискачів)</td></tr><tr><td>Затирка</td><td>цементна CG2WA, шов 2 мм</td><td>біла на облицювання до 120, сіра на підлогу і боки душу, бежева/дуб на дерев’яні поверхні</td><td></td><td class="n">біла 2 кг, сіра 5 кг, дуб 2 кг</td></tr><tr><td>Санітарний силікон</td><td>в кольорі затирки, в кути і навколо сантехніки</td><td>кути, душ, WC, умивальник</td><td></td><td class="n">4 картриджі</td></tr><tr><td>Кутові профілі</td><td>L-профіль 2,5 м, матовий чорний або білий (за облицюванням)</td><td>кромки перегородки душу, верхній край облицювання на 120 см, кут димоходу, кромки стінки WC</td><td></td><td class="n">6 шт.</td></tr><tr><td>Фарба над облицюванням</td><td>мийна фарба для ванних з протигрибковою добавкою, біла</td><td>стіни вище 120 см + стеля</td><td></td><td class="n">2,5 л (2 шари)</td></tr></tbody></table><p class="small">Душ в обох варіантах без скла. Великі формати 60 × 120 класти із системою вирівнювання і клеєм для великих форматів; шов 2 мм. У коридорі облицювання немає, лише плінтус із плитки.</p></section>
+
 
 
 <style>
@@ -117,7 +117,7 @@ td.n{text-align:right;white-space:nowrap}
 <ul>
 <li><b>Задня стіна:</b> пральна машина, над нею на всю ширину (105 см, від лівої стіни до душу) три дубові полиці на висоті 105, 135 і 165 см, а над ними три зелені шафки Trenta 35 × 58 × 23 см до стелі (190–248 см). У куті біля пральної машини стоїть бамбуковий кошик для білизни 40 × 30 см.</li>
 <li><b>Ліва стіна (від задньої):</b> чорна рушникосушка 45 × 132 см, умивальник Dante з круглим дзеркалом, низька шафка з подвійною розеткою над нею.</li>
-<li><b>Душ:</b> walk-in 82 × 90 см (перегородка 90 см), лінійний трап біля задньої стіни, Showerpipe на правій стіні.</li>
+<li><b>Душ:</b> walk-in 82 × 90 см без скла (перегородка 90 см), лінійний трап біля задньої стіни, Showerpipe на правій стіні.</li>
 <li><b>Права стіна біля душу:</b> чорний тримач рушників 65 см на висоті 120 см і два гачки для халатів на висоті 170 см, одразу під рукою з душу.</li>
 <li><b>Стіна над WC:</b> дві дубові полиці 78 × 15 см на висоті 150 і 180 см для декору, стільниця інсталяції на 115 см як третя поличка.</li>
 <li><b>WC:</b> підвісний на правій стіні в куті біля передньої стіни, чашею до стіни з умивальником. Інсталяційна стінка 15 × 78 см, висота 115 см з дубовою стільницею, вісь унітаза 40 см від передньої стіни. Перед унітазом бл. 96 см вільного місця. Перегородки біля WC немає.</li>
@@ -129,12 +129,13 @@ td.n{text-align:right;white-space:nowrap}
 <li>Подвійна розетка над низькою шафкою біля умивальника.</li>
 <li>Двері на кухню в торцевій стіні коридору – положення орієнтовне (80 см, розпашні, білі).</li>
 <li>Кімната 1 (і ще 2 кімнати): вікно Ekosun 7 тристулкове без центрального імпоста 2100 × 1500 мм, всередині біле / ззовні горіх, потрійне скління Ug 0,5 (Uw 0,78), з підставочним профілем +3 см. Проріз розширити приблизно до 212 × 153 см (з 208 × 145) – <b>перед замовленням заміряти фактичний проріз</b>, вікно на 1–2 см з кожного боку менше. Монтаж у зовнішній стіні 60 см, всередині пароізоляційна, ззовні паропроникна стрічка; внутрішнє підвіконня біле бл. 40 см, зовнішній відлив темно-коричневий; радіатор і труби під вікном залишаються.</li>
-<li>Кімната 2 (бл. 4 × 4 м) і кімната 1 (бл. 4 × 2,7 м): вініл Parador 8.0 світлий дуб, укладений у напрямку світла від вікна (дошки перпендикулярно до стіни з вікном). Основу вирівняти самовирівнювальною сумішшю (рівність бл. 2 мм на 1 м), на бетон PE-плівка, компенсаційний зазор біля стін і навколо труб опалення мін. 8–10 мм (закрити плінтусом / розетками); перехід коридор (плитка) – кімната під дверним полотном низьким перехідним профілем, висоти шарів підлоги узгодити.</li>
+<li>Кімната 2 (бл. 4 × 4 м) і кімната 1 (бл. 4 × 2,7 м): вініл Parador 8.0 світлий дуб, укладений у напрямку світла від вікна (дошки перпендикулярно до стіни з вікном). Основу вирівняти самовирівнювальною сумішшю (рівність бл. 2 мм на 1 м), на бетон PE-плівка, компенсаційний зазор біля стін і навколо труб опалення мін. 8–10 мм (закрити плінтусом / розетками). Існуючі труби опалення (2 паралельні, бл. 8–15 см над підлогою) залишаються: у кімнаті 1 ідуть уздовж стіни з вікном від стояка ліворуч біля радіатора до правого кута і там проходять крізь стіну в кімнату 2; у кімнаті 2 продовжуються уздовж усієї стіни з вікном і уздовж задньої стіни. Радіатори з вертикальним стояком ліворуч залишаються на місцях (кімната 2: довший радіатор, зсунутий під праву частину вікна) – підлогу і стяжку робити під ними, плінтуси (58 мм) ставити під трубами або в цих місцях не ставити й трубу лише пофарбувати; проходи труб у підлогу/до радіатора закрити розетками; перехід коридор (плитка) – кімната під дверним полотном низьким перехідним профілем, висоти шарів узгодити.</li>
 <li>Кімната 2: існуючі двері між кімнатами 1 і 2 закласти. Невелику дров’яну пічку (бл. 50 см заввишки) підключити до існуючого димоходу в стіні до ванної (димовідвід на висоті бл. 150 см, розетка). Під пічкою і перед нею негорюча підкладка (скло/камінь/плитка) – мін. 30 см перед дверцятами і 10 см з боків за ČSN 06 1008, краще 50 см; вініл під пічкою не укладати. Відстані від горючих матеріалів – за інструкцією пічки. Перед введенням в експлуатацію ревізія димоходу (сажотрус) і гільзування димоходу, якщо потрібно. Потужність пічки відповідно до кімнати бл. 40 м³ – достатньо бл. 4–6 кВт.</li>
+<li>Двері до кімнат 1 і 2 зсунуті ближче одна до одної, до перегородки між кімнатами (прорізи бл. 12 см від перегородки). Відчиняються всередину кімнат, завіси біля перегородки: кімната 2 = праві двері (відчинене полотно лежить біля перегородки, далеко від пічки), кімната 1 = ліві двері (полотно лежить біля перегородки, відкриває вид на вікно). Вимикачі в кімнатах ставити з боку ручки.</li>
 <li>Люк на горище: квадратний бл. 70 × 70 см у стелі коридору прямо над дверима у ванну, утеплена й герметична кришка; доступ по складаних сходах або приставній драбині.</li>
 <li>Вентилятор на правій (зовнішній) стіні одразу за краєм душу під стелею, отвір прямо назовні.</li>
 <li>Лінійний трап замість точкового: з плиткою 60 × 60 достатньо ухилу в один бік.</li>
-<li>Без перегородки при глибині душу 90 см вода може бризкати в кімнату; за потреби додати нерухоме скло 30–40 см на праву стіну.</li>
+<li>Душ без скла (вирішено): ухил підлоги душу до трапу, верхній душ якомога ближче до задньої стіни, гідроізоляція всієї підлоги ванної.</li>
 <li>Рушникосушка на лівій стіні: для водяної треба підвести опалення до лівої стіни, для електричної достатньо розетки або виводу.</li>
 </ul>
 </div>
@@ -154,7 +155,7 @@ const VIEWS = {
   chodba:  {n:'Коридор до ванної', pos:[90,160,648], tgt:[100,112,258], fov:72, d:'Коридор 195 × 400 см від кухні до ванної: попереду розсувні двері у ванну, праворуч вбудована шафа 180 см і прохід на веранду, ліворуч двері до кімнат 2 і 1. Плитка продовжується з ванної без порогу.'},
   chodba2: {n:'Коридор від ванної', pos:[66,160,280], tgt:[90,110,658], fov:74, d:'Вигляд від дверей ванної: ліворуч вбудована шафа і прохід на веранду, праворуч двері до кімнати 2 і до кімнати 1, у глибині двері на кухню.'},
   pulez:   {n:'Люк на горище', pos:[120,140,560], tgt:[66,235,300], fov:70, d:'Квадратний люк на горище бл. 70 × 70 см у стелі прямо над дверима у ванну.'},
-  pokoj1:  {n:'Кімната 1 від дверей', pos:[-8,160,505], tgt:[-415,118,530], fov:74, d:'Кімната 1 без меблів, вигляд з коридору: нове тристулкове вікно Ekosun 7 210 × 150 см (всередині біле, ззовні горіх, потрійне скління; проріз трохи розширено з 208 × 145) у зовнішній стіні 60 см, біле внутрішнє підвіконня, існуючий радіатор і труби залишаються.'},
+  pokoj1:  {n:'Кімната 1 від дверей', pos:[-8,160,447], tgt:[-415,118,530], fov:74, d:'Кімната 1 без меблів, вигляд з коридору: нове тристулкове вікно Ekosun 7 210 × 150 см (всередині біле, ззовні горіх, потрійне скління; проріз трохи розширено з 208 × 145) у зовнішній стіні 60 см, біле внутрішнє підвіконня, існуючий радіатор і труби залишаються.'},
   pokoj1o: {n:'Кімната 1 – вікно', pos:[-270,140,530], tgt:[-475,128,530], fov:68, d:'Деталь вікна: Ekosun 7, три стулки, з них пара зі штульпом без центрального імпоста (точне відкривання уточнити при замовленні) (210 × 150 см, потрійне скління Ug 0,5), глибокий внутрішній відкіс стіни 60 см, біле підвіконня над існуючим радіатором.'},
   pokoj2:  {n:'Кімната 2', pos:[-30,160,330], tgt:[-415,118,140], fov:76, d:'Кімната 2 бл. 4 × 4 м без меблів, праворуч пічка біля димоходу: таке саме вікно Ekosun 7 210 × 150 см (біле/горіх, потрійне скління), вінілова підлога Parador 8.0 світлий дуб, білі плінтуси, існуючий радіатор і труби під вікном залишаються.'},
   pokoj2o: {n:'Кімната 2 – вікно', pos:[-250,150,330], tgt:[-475,120,160], fov:72, d:'Кімната 2 від дверей до вікна, вінілова підлога світлий дуб, укладена в напрямку падіння світла.'},
@@ -207,15 +208,36 @@ const vinylC = canvas(1024,512,(g,w,h)=>{const r=rnd(33);const L=w*0.83;   // pl
   g.fillStyle='rgba(0,0,0,.22)';g.fillRect(0,y,w,1.5);g.fillRect(e,y,1.5,128);g.fillRect((e+L)%w,y,1.5,128)}});
 const towelC = canvas(64,64,(g,w,h)=>{const r=rnd(21);g.fillStyle='#fff';g.fillRect(0,0,w,h);for(let k=0;k<900;k++){const v=150+r()*105;g.fillStyle=`rgb(${v},${v},${v})`;g.fillRect(r()*w,r()*h,1,1)}});
 
+(function(){const V={B:{shower:'wbig',wall:'wbig',wallH:250,wc:'wood',floor:'floor',woodCol:[170,120,70]},
+ D:{shower:'floor',showerBack:'wood',wall:'wbig',wallH:120,wc:'wood',floor:'floor',greyV:172,woodCol:[200,160,115]}};
+ let k='B';try{const q=(new URLSearchParams(location.search).get('styl')||'').toUpperCase();if(V[q])k=q}catch(e){}
+ if(window.__styleKey&&V[window.__styleKey])k=window.__styleKey; window.__styleKey=k; if(!window.__style)window.__style=V[k];})();
+// ---- style variants (wife's references): wood-look tile, grey concrete 60x120, white glossy 60x120, black&white pattern 20x20
+const WOODCOL=(window.__style&&window.__style.woodCol)||[196,150,100];
+const woodTC = canvas(1024,512,(g,w,h)=>{const r=rnd(41);g.fillStyle='#8a6a4a';g.fillRect(0,0,w,h);for(let row=0;row<3;row++){const y=row*h/3, off=[0,.37,.71][row]*w;
+  for(const x0 of [off-w,off]){const k=(r()-.5)*26;const[c0,c1,c2]=WOODCOL;g.fillStyle=`rgb(${c0+k},${c1+k},${c2+k})`;g.fillRect(x0+2,y+2,w-4,h/3-4);
+   for(let q=0;q<45;q++){const yy=y+4+r()*(h/3-8);g.strokeStyle=`rgba(${c0-70},${c1-60},${c2-45},${.07+r()*.18})`;g.lineWidth=.6+r()*2;g.beginPath();g.moveTo(x0,yy);for(let xx=0;xx<=w;xx+=16)g.lineTo(x0+xx,yy+Math.sin(xx/(40+q*3)+q)*3);g.stroke()}
+   for(let q=0;q<3;q++){g.fillStyle=`rgba(${c0-80},${c1-70},${c2-50},.18)`;g.beginPath();g.ellipse(x0+r()*w,y+10+r()*(h/3-20),8+r()*14,3+r()*3,0,0,7);g.fill()}}}});
+const greyC = canvas(512,1024,(g,w,h)=>{const r=rnd(43);g.fillStyle='#8c8b87';g.fillRect(0,0,w,h);const b=(window.__style&&window.__style.greyV)||150;g.fillStyle=`rgb(${b},${b-1},${b-4})`;g.fillRect(2,2,w-4,h-4);mottle(g,2,2,w-4,h-4,b,34,900,r)});
+const wbigC = canvas(512,1024,(g,w,h)=>{g.fillStyle='#cfcfca';g.fillRect(0,0,w,h);const gr=g.createLinearGradient(0,0,w,h);gr.addColorStop(0,'#fbfbf9');gr.addColorStop(.5,'#f2f2ef');gr.addColorStop(1,'#f7f7f4');g.fillStyle=gr;g.fillRect(2,2,w-4,h-4);const r=rnd(45);for(let k=0;k<300;k++){g.fillStyle=`rgba(200,200,195,${r()*.06})`;g.fillRect(r()*w,r()*h,2,2)}});
+const patC = canvas(512,512,(g,w,h)=>{const s=256;g.fillStyle='#bdbdb8';g.fillRect(0,0,w,h);
+  const tile=(x,y,inv,kind)=>{const fg=inv?'#f3f1ec':'#1f1f1f',bg=inv?'#1f1f1f':'#f3f1ec';g.save();g.translate(x+1,y+1);g.fillStyle=bg;g.fillRect(0,0,s-2,s-2);g.fillStyle=fg;g.strokeStyle=fg;g.lineWidth=10;
+   if(kind===0){for(let i=0;i<4;i++)for(let j=0;j<4;j++){g.beginPath();g.arc(32+i*64,32+j*64,22,0,7);g.stroke()}}
+   else if(kind===1){g.beginPath();g.moveTo(127,8);g.lineTo(246,127);g.lineTo(127,246);g.lineTo(8,127);g.closePath();g.fill();g.fillStyle=bg;g.beginPath();g.moveTo(127,58);g.lineTo(196,127);g.lineTo(127,196);g.lineTo(58,127);g.closePath();g.fill();g.fillStyle=fg;g.beginPath();g.arc(127,127,26,0,7);g.fill()}
+   else if(kind===2){for(let i=0;i<8;i++){g.fillRect(i*32,0,14,s);} }
+   else {for(let i=0;i<4;i++)for(let j=0;j<4;j++){g.save();g.translate(32+i*64,32+j*64);g.rotate(Math.PI/4);g.fillRect(-16,-16,32,32);g.restore()}}
+   g.restore()};
+  tile(0,0,false,0);tile(s,0,true,1);tile(0,s,false,1);tile(s,s,false,3)});
+
 function M(o){return new S.MeshStandardMaterial(o)}
-const T = {floor:tex(floorC,1),floorB:tex(floorB),white:tex(whiteC,1),whiteB:tex(whiteB),sage:tex(sageC,1),sageB:tex(sageB),oak:tex(oakC,1),hall:tex(hallC,1),vinyl:tex(vinylC,1),towel:tex(towelC)};
+const T = {floor:tex(floorC,1),floorB:tex(floorB),white:tex(whiteC,1),whiteB:tex(whiteB),sage:tex(sageC,1),sageB:tex(sageB),oak:tex(oakC,1),hall:tex(hallC,1),vinyl:tex(vinylC,1),wood:tex(woodTC,1),grey:tex(greyC,1),wbig:tex(wbigC,1),pat:tex(patC,1),towel:tex(towelC)};
 function rep(t,x,y){const c=t.clone();c.needsUpdate=true;c.repeat.set(x,y);return c}
 const paint = M({color:'#efede8',roughness:.95,envMapIntensity:.5});
 const ceramic = M({color:'#fbfbfa',roughness:.08,envMapIntensity:1});
 const black = M({color:'#1b1b1b',roughness:.45,metalness:.55,envMapIntensity:.8});
 const steel = M({color:'#b9bdc0',roughness:.3,metalness:.9});
 const oakW = M({map:rep(T.oak,1/50,1/50),roughness:.55,envMapIntensity:.4});    // world-scale UV for extrudes
-const sage = M({color:'#748a70',roughness:.7,envMapIntensity:.4});
+const sage = M({color:(window.__style&&window.__style.cab)||'#748a70',roughness:.7,envMapIntensity:.4});
 const glass = M({color:'#2a3134',roughness:.05,metalness:.3});
 function towelM(c){return M({color:c,roughness:1,bumpMap:rep(T.towel,1/6,1/6),bumpScale:.6,envMapIntensity:.2})}
 
@@ -226,7 +248,7 @@ function R(x0,x1,y0,y1,z0,z1,mat,r=.8,cast=true){const w=x1-x0,h=y1-y0,d=z1-z0;r
 function C(r1,r2,h,x,y,z,mat,rx=0,rz=0,seg=24){const m=new S.Mesh(new S.CylinderGeometry(r1,r2,h,seg),mat);m.position.set(x,y,z);m.rotation.set(rx,0,rz);m.castShadow=true;m.receiveShadow=true;scene.add(m);return m}
 // tiled plane; face: 'z+','z-','x+','x-','y+','y-'
 const SAGE_MAPS=[];
-function P(kind,tw,th,w,h,cx,cy,cz,face,opt){const base={floor:['floor','floorB',.6,.25],white:['white','whiteB',.2,.15],sage:['sage','sageB',.07,.35],hall:['hall',null,.6,0],vinyl:['vinyl',null,.55,0]}[kind];
+function P(kind,tw,th,w,h,cx,cy,cz,face,opt){const base={floor:['floor','floorB',.6,.25],white:['white','whiteB',.2,.15],sage:['sage','sageB',.07,.35],hall:['hall',null,.6,0],vinyl:['vinyl',null,.55,0],wood:['wood',null,.5,0],grey:['grey',null,.5,0],wbig:['wbig',null,.1,0],pat:['pat',null,.35,0]}[kind];
  const mp=rep(T[base[0]],w/tw,h/th);if(kind==='sage')SAGE_MAPS.push(mp);
  const mat=M(Object.assign({map:mp,roughness:base[2]},base[1]?{bumpMap:rep(T[base[1]],w/tw,h/th),bumpScale:base[3]}:{},opt||{}));
  const m=new S.Mesh(new S.PlaneGeometry(w,h),mat);m.position.set(cx,cy,cz);
@@ -245,26 +267,31 @@ B(180,195,0,112,165,243,paint);                           // WC installation wal
 R(178,195,112,115,165,243,oakW,.4);                       // oak top
 const ceil = new S.Mesh(new S.PlaneGeometry(260,300),M({color:'#f7f6f2',roughness:1}));ceil.rotation.x=Math.PI/2;ceil.position.set(97,H,120);scene.add(ceil);
 
-P('floor',120,120,195,243,97.5,.05,121.5,'y+');
-P('floor',120,120,70,15,66,.05,250.5,'y+');
-// HALLWAY floor (same tile continues from bathroom, or epoxy variant)
+const STY=Object.assign({shower:'sage',showerBack:null,wall:'white',wallH:W,wc:'white',floor:'floor'},window.__style||{});
+const TS={floor:[120,120],white:[120,60],sage:[30,60],wood:[120,60],grey:[60,120],wbig:[60,120],pat:[40,40]};
+function PS(kind,w,h,cx,cy,cz,f){const t=TS[kind];return P(kind,t[0],t[1],w,h,cx,cy,cz,f)}
+PS(STY.floor,195,243,97.5,.05,121.5,'y+');
+PS(STY.floor,70,15,66,.05,250.5,'y+');
 const HALL_EPOXY = window.__floor==='epoxy';
 if(HALL_EPOXY){const ep=new S.Mesh(new S.PlaneGeometry(195,402),M({color:'#b4b3ae',roughness:.18,metalness:0}));ep.rotation.x=-Math.PI/2;ep.position.set(97.5,.06,458);ep.receiveShadow=true;scene.add(ep);}
-else P('floor',120,120,195,402,97.5,.05,458,'y+');
-// shower: sage to ceiling
-P('sage',30,60,82,H,154,H/2,.2,'z+');
-P('sage',30,60,90,H,194.8,H/2,45,'x-');
-P('sage',30,60,90,H,113.2,H/2,45,'x+');
-P('white',120,60,8,H,109,H/2,90.2,'z+');
-// white wainscot
-P('white',120,60,105,W,52.5,W/2,.2,'z+');
-P('white',120,60,90,W,104.8,W/2,45,'x-');
-P('white',120,60,206,W,.2,W/2,103,'x+');
-P('white',120,60,31,W,15.5,W/2,205.8,'z-');
-P('white',120,60,78,112,179.8,56,204,'x-');               // installation wall face
-P('white',120,60,15,112,187.5,56,164.8,'z-');             // installation wall end
-P('white',120,60,153,W,194.8,W/2,166.5,'x-');             // right wall
-P('white',120,60,94,W,148,W/2,242.8,'z-');                // front wall
+else PS(STY.floor,195,402,97.5,.05,458,'y+');
+PS(STY.showerBack||STY.shower,82,H,154,H/2,.2,'z+');
+PS(STY.shower,90,H,194.8,H/2,45,'x-');
+PS(STY.shower,90,H,113.2,H/2,45,'x+');
+PS(STY.shower,8,H,109,H/2,90.2,'z+');
+{const wH=STY.wallH;
+PS(STY.wall,105,wH,52.5,wH/2,.2,'z+');
+PS(STY.wall,90,wH,104.8,wH/2,45,'x-');
+PS(STY.wall,206,wH,.2,wH/2,103,'x+');
+PS(STY.wall,31,wH,15.5,wH/2,205.8,'z-');
+PS(STY.wall,153,wH,194.8,wH/2,166.5,'x-');
+PS(STY.wall,94,wH,148,wH/2,242.8,'z-');}
+PS(STY.wc,78,112,179.8,56,204,'x-');
+PS(STY.wc,15,112,187.5,56,164.8,'z-');
+if(STY.glass){const fr=black, gm=M({color:'#d6e4e8',roughness:.02,metalness:.1,transparent:true,opacity:.16,depthWrite:false});   // black-framed grid glass panel (fixed half) at the shower front
+ const z=90.5,x0=113,x1=158; const gp=new S.Mesh(new S.PlaneGeometry(x1-x0,200),gm);gp.position.set((x0+x1)/2,101,z);scene.add(gp);
+ for(const y of [1,200])B(x0,x1,y,y+1.6,z-.8,z+.8,fr,false); for(const x of [x0,x1-1.6])B(x,x+1.6,1,201.6,z-.8,z+.8,fr,false);
+ for(const y of [52,102,152])B(x0,x1,y,y+1.2,z-.6,z+.6,fr,false); B((x0+x1)/2-.6,(x0+x1)/2+.6,1,201,z-.6,z+.6,fr,false);}
 // linear drain along shower back wall
 B(118,190,.06,.25,3,10,steel,false); for(let x=120;x<188;x+=2.2)B(x,x+1.1,.26,.3,4.5,8.5,M({color:'#2b2d2f',roughness:.4}),false);
 
@@ -382,7 +409,7 @@ B(30,32,0,205,243,258,trim,false); B(100,102,0,205,243,258,trim,false); B(30,102
 var BATH_DOOR=[], ROOM1_DOOR=[], OUTDOOR=[];
 /* ---------- HALLWAY 195 x 300 in front of the bathroom ---------- */
 {const Z0=258, Z1=658, VZ0=460, VZ1=550;
- B(-15,0,0,H,Z0,465,paint); B(-15,0,0,H,545,Z1,paint); B(-15,0,205,H,465,545,paint);   // left wall (rooms 1 & 2) with opening to room 1
+ B(-15,0,0,H,Z0,407,paint); B(-15,0,0,H,487,Z1,paint); B(-15,0,205,H,407,487,paint);   // left wall (rooms 1 & 2) with opening to room 1
  B(195,210,0,H,Z0,VZ0,paint); B(195,210,0,H,VZ1,Z1,paint); B(195,210,205,H,VZ0,VZ1,paint);   // right wall with opening to the veranda
  B(-15,210,0,H,Z1,Z1+15,paint);                            // end wall (kitchen)
  // veranda glimpse behind the opening
@@ -395,13 +422,13 @@ var BATH_DOOR=[], ROOM1_DOOR=[], OUTDOOR=[];
  BATH_DOOR=[R(27,101,1,203,Z0+4,Z0+8,M({color:'#f6f5f1',roughness:.45}),.4), B(34,37,95,125,Z0+8,Z0+8.4,M({color:'#1d1d1d',roughness:.4}),false)];
  // left wall: hinged doors to room 2 (near the bathroom) and room 1, 80 cm
  const doorM=M({color:'#f6f5f1',roughness:.45}), handM=M({color:'#1d1d1d',roughness:.35,metalness:.5});
- for(const zc of [316,505]){
+ for(const zc of [328,447]){   // doors moved closer together: room 2 opening 288..368 (hinge at 368), room 1 opening 407..487 (hinge at 407, by the wall between the rooms)
    const a=zc-42,b=zc+42;
    B(-.2,1.5,0,206,a-2,b+2,trim,false); const lf=R(.5,3.5,0,197,a+2,b-2,doorM,.4);
-   const hz = zc===316 ? b-8 : a+8, dir = zc===316 ? -1 : 1;
+   const hz = zc===328 ? a+8 : b-8, dir = zc===328 ? 1 : -1;
    const h1=R(3.5,6,103,105.5,hz-4,hz+4,handM,.4), h2=R(3.5,9,103.3,105.2,Math.min(hz,hz+dir*17),Math.max(hz,hz+dir*17),handM,.4);
    const h3=C(1.6,1.6,1,4,95,hz,handM,0,Math.PI/2);
-   if(zc===505) ROOM1_DOOR=[lf,h1,h2,h3];
+   if(zc===447) ROOM1_DOOR=[lf,h1,h2,h3];
  }
  // built-in wardrobe on the RIGHT wall between bathroom and veranda opening: 180 x 250 x 60, white matt, 3 doors, oak plinth
  {const z0=272,z1=452,d=60,x1=195,x0=x1-d; R(x0+1.5,x1,8,249.5,z0,z1,M({color:'#f3f2ee',roughness:.6}),.3);
@@ -409,7 +436,7 @@ var BATH_DOOR=[], ROOM1_DOOR=[], OUTDOOR=[];
   B(x0-.8,x0,95,145,z0+56.5,z0+57.5,handM,false); B(x0-.8,x0,95,145,z0+62.5,z0+63.5,handM,false); B(x0-.8,x0,95,145,z0+176,z0+177,handM,false);
   R(x0+3,x1,0,8,z0,z1,oakW,.3);}
  // skirting
- B(0,1.2,0,7,Z0+12,272,trim,false); B(0,1.2,0,7,360,461,trim,false); B(193.8,195,0,7,VZ1+2,Z1,trim,false); B(0,53,0,7,Z1-1.2,Z1,trim,false); B(141,195,0,7,Z1-1.2,Z1,trim,false);
+ B(0,1.2,0,7,Z0+12,284,trim,false); B(0,1.2,0,7,372,403,trim,false); B(0,1.2,0,7,491,Z1,trim,false); B(193.8,195,0,7,VZ1+2,Z1,trim,false); B(0,53,0,7,Z1-1.2,Z1,trim,false); B(141,195,0,7,Z1-1.2,Z1,trim,false);
  // door to the kitchen in the end wall (orientační), 80 cm, white, black lever
  {const zf=Z1, x0=55, x1=139;
   B(x0-2,x1+2,0,206,zf-1.5,zf+.2,trim,false); R(x0+2,x1-2,0,197,zf-3.5,zf-.5,doorM,.4);
@@ -432,12 +459,12 @@ var BATH_DOOR=[], ROOM1_DOOR=[], OUTDOOR=[];
  B(WX0,X1,0,H,380,Z0,paint); B(WX0,X1,0,H,Z1,680,paint);                                  // side walls
  B(WX0,X0,0,WY0,Z0,Z1,paint); B(WX0,X0,WY1,H,Z0,Z1,paint); B(WX0,X0,WY0,WY1,Z0,WZ0,paint); B(WX0,X0,WY0,WY1,WZ1,Z1,paint);   // exterior wall with opening
  P('vinyl',155,77.6,X1-X0,Z1-Z0,(X0+X1)/2,.05,(Z0+Z1)/2,'y+');                                // vinyl Parador 8.0 light oak
- P('floor',120,120,15,80,-7.5,.05,505,'y+');                                               // threshold strip in the doorway
+ P('floor',120,120,15,80,-7.5,.05,447,'y+');                                               // threshold strip in the doorway
  const rc=new S.Mesh(new S.PlaneGeometry(X1-X0,Z1-Z0),M({color:'#f7f6f2',roughness:1}));rc.rotation.x=Math.PI/2;rc.position.set((X0+X1)/2,H,(Z0+Z1)/2);scene.add(rc);ROOM_CEIL=rc;
  // skirting
- B(X0,X1,0,6,Z0,Z0+1.2,trim,false); B(X0,X1,0,6,Z1-1.2,Z1,trim,false); B(X0,X0+1.2,0,6,Z0,Z1,trim,false); B(X1-1.2,X1,0,6,Z0,465,trim,false); B(X1-1.2,X1,0,6,545,Z1,trim,false);
+ B(X0,X1,0,6,Z0,Z0+1.2,trim,false); B(X0,X1,0,6,Z1-1.2,Z1,trim,false); B(X0,X0+1.2,0,6,Z0,Z1,trim,false); B(X1-1.2,X1,0,6,Z0,403,trim,false); B(X1-1.2,X1,0,6,491,Z1,trim,false);
  // door frame on the room side
- B(X1-1.5,X1+.2,0,206,461,465,trim,false); B(X1-1.5,X1+.2,0,206,545,549,trim,false); B(X1-1.5,X1+.2,205,208,461,549,trim,false);
+ B(X1-1.5,X1+.2,0,206,403,407,trim,false); B(X1-1.5,X1+.2,0,206,487,491,trim,false); B(X1-1.5,X1+.2,205,208,403,491,trim,false);
  // ---- window Ekosun 7: 3 sashes, white inside / walnut outside, frame depth 8 cm set 15 cm from the outer face
  const fw=M({color:'#f8f8f6',roughness:.35}), fb=M({color:'#4e3320',roughness:.55}), gl=M({color:'#cfe0e6',roughness:.02,metalness:.1,transparent:true,opacity:.18,depthWrite:false});
  const FX0=-460, FX1=-452, fr=7, sw=(WZ1-WZ0)/3;
@@ -457,12 +484,14 @@ var BATH_DOOR=[], ROOM1_DOOR=[], OUTDOOR=[];
  R(FX1,X0+3,WY0-2.5,WY0,WZ0-2,WZ1+2,M({color:'#f7f7f5',roughness:.3}),.4);
  R(WX0-4,FX0,WY0-6,WY0-3,WZ0-2,WZ1+2,fb,.3);
  // existing radiator + pipes (stay): panel ~100 x 60 under the window, two pipes along the wall near the floor
- {const rx=X0+2, zc=530; R(rx+2,rx+11,18,78,zc-50,zc+50,M({color:'#f4f4f2',roughness:.45}),1);
-  for(let z=zc-48;z<=zc+48;z+=3.2)B(rx+10.9,rx+11.2,20,76,z,z+.6,M({color:'#e4e4e1',roughness:.6}),false);
+ {const rx=X0+2, zc=515, hw=45, rz=575; R(rx+2,rx+11,20,72,zc-hw,zc+hw,M({color:'#f4f4f2',roughness:.45}),1);   // existing radiator (stays), as in the photo
+  for(let z=zc-hw+2;z<=zc+hw-2;z+=3.2)B(rx+10.9,rx+11.2,22,70,z,z+.6,M({color:'#e4e4e1',roughness:.6}),false);
   const pm=M({color:'#efefec',roughness:.5});
-  C(1.1,1.1,Z1-Z0-4,rx+3,9,(Z0+Z1)/2,pm,Math.PI/2); C(1.1,1.1,Z1-Z0-4,rx+3,14,(Z0+Z1)/2,pm,Math.PI/2);
-  C(1.1,1.1,10,rx+3,22,zc-56,pm); C(1.1,1.1,62,rx+3,45,zc+56,pm);
-  R(rx+2,rx+6,60,66,zc-57,zc-51,M({color:'#d8d8d5'}),.5);}
+  for(const y of [9,14])C(1.1,1.1,575-(Z0-15),rx+3,y,(Z0-15+575)/2,pm,Math.PI/2);       // two heating pipes along the window wall (stay)
+  C(1.1,1.1,66-12,rx+3,(66+12)/2,rz,pm);                                          // riser left of the radiator
+  C(1.1,1.1,rz-(zc+hw),rx+5,66,(rz+zc+hw)/2,pm,Math.PI/2); C(1.1,1.1,rz-(zc+hw),rx+5,24,(rz+zc+hw)/2,pm,Math.PI/2);   // connections top / bottom
+  R(rx+4,rx+8,63,69,zc+hw-1,zc+hw+3,M({color:'#d8d8d5'}),.5);                     // thermostatic valve
+ }
  // outdoor backdrop seen through the window
  {const bd=new S.Mesh(new S.PlaneGeometry(1400,700),new S.MeshBasicMaterial({color:'#dfe7ea'}));bd.rotation.y=Math.PI/2;bd.position.set(-1100,200,530);scene.add(bd);OUTDOOR.push(bd);
   const gr=new S.Mesh(new S.PlaneGeometry(700,1400),new S.MeshBasicMaterial({color:'#b9c2a8'}));gr.rotation.x=-Math.PI/2;gr.position.set(-830,-40,530);scene.add(gr);OUTDOOR.push(gr);}
@@ -479,7 +508,7 @@ var BATH_DOOR=[], ROOM1_DOOR=[], OUTDOOR=[];
  P('vinyl',155,77.6,X1-X0,Z1-Z0,(X0+X1)/2,.05,(Z0+Z1)/2,'y+');                                // vinyl Parador 8.0 light oak
  const rc=new S.Mesh(new S.PlaneGeometry(X1-X0,Z1-Z0),M({color:'#f7f6f2',roughness:1}));rc.rotation.x=Math.PI/2;rc.position.set((X0+X1)/2,H,(Z0+Z1)/2);scene.add(rc);ROOM2_CEIL=rc;
  // skirting
- B(X0,X1,0,6,Z0,Z0+1.2,trim,false); B(X0,X1,0,6,Z1-1.2,Z1,trim,false); B(X0,X0+1.2,0,6,Z0,Z1,trim,false); B(X1-1.2,X1,0,6,Z0,272,trim,false); B(X1-1.2,X1,0,6,360,Z1,trim,false);
+ B(X0,X1,0,6,Z0,Z0+1.2,trim,false); B(X0,X1,0,6,Z1-1.2,Z1,trim,false); B(X0,X0+1.2,0,6,Z0,Z1,trim,false); B(X1-1.2,X1,0,6,Z0,284,trim,false); B(X1-1.2,X1,0,6,372,Z1,trim,false);
  // wood stove (kamínka) on a glass floor plate, flue into the existing chimney (chimney face x=-15, z 206..258)
  {const zc=232, sx1=-35, sx0=sx1-35, sw=20, blk=M({color:'#222322',roughness:.55,metalness:.4}), gp=M({color:'#cfd8da',roughness:.05,metalness:.1,transparent:true,opacity:.35});
   R(sx0-50,-15,.05,1.0,zc-sw-12,zc+sw+12,gp,1);                                     // tempered glass plate: 50 cm in front, ~10 cm to the sides
@@ -491,8 +520,8 @@ var BATH_DOOR=[], ROOM1_DOOR=[], OUTDOOR=[];
   C(6,6,-15-(sx0+sx1)/2,((sx0+sx1)/2-15)/2,148,zc,blk,0,Math.PI/2);                              // elbow into the chimney
   C(9.5,9.5,1.2,-15.6,148,zc,M({color:'#2b2b2b',roughness:.5}),0,Math.PI/2);}           // wall rosette
  // door from the hallway (closed leaf, room side)
- B(X1-1.5,X1+.2,0,206,270,274,trim,false); B(X1-1.5,X1+.2,0,206,358,362,trim,false); B(X1-1.5,X1+.2,205,208,270,362,trim,false);
- {const dm=M({color:'#f6f5f1',roughness:.45}), hm=M({color:'#1d1d1d',roughness:.35,metalness:.5}); R(X1-4.5,X1-1.5,0,197,274,358,dm,.4); R(X1-7,X1-4.5,103,105.5,346,354,hm,.4); R(X1-9,X1-4.5,103.3,105.2,337,354,hm,.4);}
+ B(X1-1.5,X1+.2,0,206,284,288,trim,false); B(X1-1.5,X1+.2,0,206,368,372,trim,false); B(X1-1.5,X1+.2,205,208,284,372,trim,false);
+ {const dm=M({color:'#f6f5f1',roughness:.45}), hm=M({color:'#1d1d1d',roughness:.35,metalness:.5}); R(X1-4.5,X1-1.5,0,197,288,368,dm,.4); R(X1-7,X1-4.5,103,105.5,292,300,hm,.4); R(X1-9,X1-4.5,103.3,105.2,292,309,hm,.4);}
  // ---- window Ekosun 7: 3 sashes, white inside / walnut outside, frame depth 8 cm set 15 cm from the outer face
  const fw=M({color:'#f8f8f6',roughness:.35}), fb=M({color:'#4e3320',roughness:.55}), gl=M({color:'#cfe0e6',roughness:.02,metalness:.1,transparent:true,opacity:.18,depthWrite:false});
  const FX0=-460, FX1=-452, fr=7, sw=(WZ1-WZ0)/3;
@@ -512,12 +541,15 @@ var BATH_DOOR=[], ROOM1_DOOR=[], OUTDOOR=[];
  R(FX1,X0+3,WY0-2.5,WY0,WZ0-2,WZ1+2,M({color:'#f7f7f5',roughness:.3}),.4);
  R(WX0-4,FX0,WY0-6,WY0-3,WZ0-2,WZ1+2,fb,.3);
  // existing radiator + pipes (stay): panel ~100 x 60 under the window, two pipes along the wall near the floor
- {const rx=X0+2, zc=180; R(rx+2,rx+11,18,78,zc-50,zc+50,M({color:'#f4f4f2',roughness:.45}),1);
-  for(let z=zc-48;z<=zc+48;z+=3.2)B(rx+10.9,rx+11.2,20,76,z,z+.6,M({color:'#e4e4e1',roughness:.6}),false);
+ {const rx=X0+2, zc=136, hw=72, rz=240; R(rx+2,rx+11,18,78,zc-hw,zc+hw,M({color:'#f4f4f2',roughness:.45}),1);   // existing radiator (stays), as in the photo
+  for(let z=zc-hw+2;z<=zc+hw-2;z+=3.2)B(rx+10.9,rx+11.2,20,76,z,z+.6,M({color:'#e4e4e1',roughness:.6}),false);
   const pm=M({color:'#efefec',roughness:.5});
-  C(1.1,1.1,Z1-Z0-4,rx+3,9,(Z0+Z1)/2,pm,Math.PI/2); C(1.1,1.1,Z1-Z0-4,rx+3,14,(Z0+Z1)/2,pm,Math.PI/2);
-  C(1.1,1.1,10,rx+3,22,zc-56,pm); C(1.1,1.1,62,rx+3,45,zc+56,pm);
-  R(rx+2,rx+6,60,66,zc-57,zc-51,M({color:'#d8d8d5'}),.5);}
+  for(const y of [9,14])C(1.1,1.1,Z1+15-(Z0+3),rx+3,y,(Z0+3+Z1+15)/2,pm,Math.PI/2);       // two heating pipes along the window wall (stay)
+  C(1.1,1.1,72-12,rx+3,(72+12)/2,rz,pm);                                          // riser left of the radiator
+  C(1.1,1.1,rz-(zc+hw),rx+5,72,(rz+zc+hw)/2,pm,Math.PI/2); C(1.1,1.1,rz-(zc+hw),rx+5,22,(rz+zc+hw)/2,pm,Math.PI/2);   // connections top / bottom
+  R(rx+4,rx+8,69,75,zc+hw-1,zc+hw+3,M({color:'#d8d8d5'}),.5);                     // thermostatic valve
+  for(const y of [9,14]){C(1.1,1.1,X1-X0-4,(X0+X1)/2+2,y,Z0+3,pm,0,Math.PI/2);const cs=new S.Mesh(new S.SphereGeometry(1.1,12,8),pm);cs.position.set(rx+3,y,Z0+3);scene.add(cs);}   // pipes turn and run along the back wall
+ }
  // ceiling light point + room light
  const l=new S.PointLight('#fff3e2',.75,600,1.3);l.position.set((X0+X1)/2,236,(Z0+Z1)/2);scene.add(l);
  B((X0+X1)/2-5,(X0+X1)/2+5,248,250,(Z0+Z1)/2-5,(Z0+Z1)/2+5,M({color:'#fff',emissive:'#fff8ea',emissiveIntensity:1.5}),false);
@@ -559,13 +591,9 @@ const up=e=>{pts.delete(e.pointerId);if(pts.size<2)pinch=0;fig.style.cursor='gra
 fig.addEventListener('pointerup',up);fig.addEventListener('pointercancel',up);
 fig.addEventListener('wheel',e=>{e.preventDefault();fov=Math.max(35,Math.min(95,fov+e.deltaY*.03));draw()},{passive:false});
 
-const TILES=[['Шавлієво-зелена',[126,150,124],'#e6e8e2'],['Пісочно-бежева',[196,178,150],'#efebe4'],['Біла глянцева',[234,234,230],'#cfd0cc'],['Теракотова',[178,104,76],'#e9e1d8'],['Пляшково-зелена',[50,80,64],'#d9dcd6'],['Сіро-бежева',[168,160,148],'#e4e1dc']];
-function setTile(i){TC=TILES[i][1];TG=TILES[i][2];TILE_DRAW(sageC.getContext('2d'),sageC.width,sageC.height);T.sage.needsUpdate=true;SAGE_MAPS.forEach(m=>m.needsUpdate=true);
- document.querySelectorAll('#tiles button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));draw()}
 const tl=document.getElementById('tiles');
-if(tl){tl.innerHTML=TILES.map((t,i)=>`<button aria-pressed="${i===0}"><i style="background:rgb(${t[1].join(',')})"></i>${t[0]}</button>`).join('');
- tl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setTile([...tl.children].indexOf(b))})}
-window.setTile=setTile;
+if(tl){const cur=window.__styleKey||'B';tl.innerHTML=[['B','B – біле і дерево','#f2f2ef'],['D','D – світлий бетон і дерево','#c4c3bf']].map(([k,n,c])=>`<button data-s="${k}" aria-pressed="${k===cur}"><i style="background:${c}"></i>${n}</button>`).join('');
+ tl.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&b.dataset.s!==cur){const u=new URL(location.href);u.searchParams.set('styl',b.dataset.s);location.href=u.toString()}})}
 window.setView=setView;
 setView(location.hash.slice(1) in VIEWS ? location.hash.slice(1) : 'vchod');
 }
